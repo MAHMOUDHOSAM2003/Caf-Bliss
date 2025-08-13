@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order Now - Café Bliss</title>
+  <link rel="stylesheet" href="Css/login.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+</head>
+<body>
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">Place Your Order</h2>
+    <form onsubmit="handleOrder(event)">
+      <div class="mb-3">
+        <label for="product" class="form-label">Select Product</label>
+        <select class="form-select" id="product">
+          <option>Hot Latte</option>
+          <option>Iced Coffee</option>
+          <option>Chocolate Cake</option>
+          <option>Iced Tea</option>
+          <option>Mango Juice</option>
+          <option>Tea</option>
+          <option>Latte</option>
+          <option>Hot Chocolate</option>
+          <option>Sahlab</option>
+          <option>French Coffee</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label for="quantity" class="form-label">Quantity</label>
+        <input type="number" class="form-control" id="quantity" min="1" value="1" />
+      </div>
+      <button type="submit" class="btn btn-success w-100">Place Order</button>
+    </form>
+  </div>
+
+  <script src="JS/handleorder.js"></script>
+</body>
+</html>

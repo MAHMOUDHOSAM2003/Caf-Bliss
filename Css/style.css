@@ -1,0 +1,54 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+/* ========== الوضع الليلي ========== */
+.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+.dark-mode .navbar,
+.dark-mode .card,
+.dark-mode footer {
+  background-color: #1e1e1e !important;
+  color: #fff;
+}
+
+.dark-mode .card {
+  border-color: #333;
+}
+
+/* Cards*/
+.card img {
+  height: 350px;
+  object-fit: cover;
+}
+
+/* ========== السلايدر ========== */
+.carousel-item img {
+  height: 650px;
+  object-fit: cover;
+}
+
+/* ========== الفوتر ========== */
+footer {
+  background-color: #f8f9fa;
+  font-size: 20px;
+}
+
+/* ========== تجاوب بسيط ========== */
+@media (max-width: 768px) {
+  .card img {
+    height: 180px;
+  }
+
+  .carousel-item img {
+    height: 280px;
+  }
+}
